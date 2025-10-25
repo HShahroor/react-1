@@ -1,0 +1,9 @@
+.BgColor{background-color: rgb(44,62,80,1);}
+.BgColor a {
+  color:rgba(26, 188, 156, 1) !important;
+}
+
+.socialicon:hover {
+  color:rgb(44,62,80,1);   
+  background-color: white; 
+}
